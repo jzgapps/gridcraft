@@ -1,0 +1,29 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.*
+
+# Build
+dist/
+out/
+.next/
+build/
+
+# Entorno
+.env*
+.env.*.local
+.vercel
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Rust (no subir target)
+/gc-src/target/
+
+# Referencia (no subir al repo web)
+/gc-src/.git/
